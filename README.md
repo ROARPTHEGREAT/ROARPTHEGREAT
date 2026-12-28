@@ -44,6 +44,8 @@
 
 ## Getting started
 
+Full guides, device notes and troubleshooting are in the **[wiki](https://github.com/ROARPTHEGREAT/ROARPTHEGREAT/wiki)**.
+
 1. Pick a port above and open its page.
 2. Download the zip from its latest release.
 3. Follow the install steps on that page to add your own game files and copy the port to your handheld.
