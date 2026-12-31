@@ -4,7 +4,7 @@
 
 **Bringing games to Anbernic handhelds with [PortMaster](https://portmaster.games)**
 
-![Ports](https://img.shields.io/badge/ports-16-2ea44f?style=flat-square) ![Tested on RG34XXSP](https://img.shields.io/badge/tested_on-RG34XXSP-8957e5?style=flat-square) [![PortMaster](https://img.shields.io/badge/made_for-PortMaster-1f6feb?style=flat-square)](https://portmaster.games)
+![Ports](https://img.shields.io/badge/ports-18-2ea44f?style=flat-square) ![Tested on RG34XXSP](https://img.shields.io/badge/tested_on-RG34XXSP-8957e5?style=flat-square) [![PortMaster](https://img.shields.io/badge/made_for-PortMaster-1f6feb?style=flat-square)](https://portmaster.games)
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/rafiqurrahmanpriyam) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rafiqurrahmanpriyam) [![Reddit profile](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/Dull-Gate-9567/) [![r/RG34XXSP community](https://img.shields.io/badge/r%2FRG34XXSP-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/RG34XXSP/)
 
@@ -40,8 +40,8 @@
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/virtuacop-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/virtuacop-portmaster/main/port/virtuacop/cover.png" alt="" height="80"><br><b>Virtua Cop</b></a><br><sub>Sega AM2's classic 1996 arcade light-gun shooter (PC edition), on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/virtuacop-portmaster/releases/latest"><sub>Download</sub></a></td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/virtuacop2-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/virtuacop2-portmaster/main/port/virtuacop2/cover.png" alt="" height="80"><br><b>Virtua Cop 2</b></a><br><sub>Sega AM2's 1997 arcade light-gun shooter sequel (PC edition), on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/virtuacop2-portmaster/releases/latest"><sub>Download</sub></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/hotd-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/hotd-portmaster/main/port/hotd/cover.png" alt="" height="80"><br><b>The House of the Dead</b></a><br><sub>Sega AM1's iconic 1998 zombie light-gun rail shooter (PC edition), on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/hotd-portmaster/releases/latest"><sub>Download</sub></a></td>
   </tr>
 </table>
 
