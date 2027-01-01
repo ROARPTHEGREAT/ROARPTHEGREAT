@@ -45,7 +45,7 @@
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster/main/docs/screenshots/menu.png" alt="" height="80"><br><b>The House of the Dead 2</b></a><br><sub>The classic SEGA light-gun shooter (2001 PC), running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster/releases/latest"><sub>Download</sub></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster/main/docs/screenshots/title.png" alt="" height="80"><br><b>The House of the Dead III</b></a><br><sub>The SEGA light-gun shooter (2005 PC), running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster#install"><sub>Build &amp; install</sub></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster/main/docs/screenshots/title.png" alt="" height="80"><br><b>The House of the Dead III</b></a><br><sub>The SEGA light-gun shooter (2005 PC), running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster/releases/latest"><sub>Download</sub></a></td>
   </tr>
 </table>
 
