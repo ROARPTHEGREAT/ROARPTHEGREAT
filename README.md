@@ -4,7 +4,7 @@
 
 **Bringing games to Anbernic handhelds with [PortMaster](https://portmaster.games)**
 
-![Ports](https://img.shields.io/badge/ports-21-2ea44f?style=flat-square) ![Tested on RG34XXSP](https://img.shields.io/badge/tested_on-RG34XXSP-8957e5?style=flat-square) [![PortMaster](https://img.shields.io/badge/made_for-PortMaster-1f6feb?style=flat-square)](https://portmaster.games)
+![Ports](https://img.shields.io/badge/ports-22-2ea44f?style=flat-square) ![Tested on RG34XXSP](https://img.shields.io/badge/tested_on-RG34XXSP-8957e5?style=flat-square) [![PortMaster](https://img.shields.io/badge/made_for-PortMaster-1f6feb?style=flat-square)](https://portmaster.games)
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/rafiqurrahmanpriyam) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rafiqurrahmanpriyam) [![Reddit profile](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/Dull-Gate-9567/) [![r/RG34XXSP community](https://img.shields.io/badge/r%2FRG34XXSP-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/RG34XXSP/)
 
@@ -47,6 +47,9 @@
     <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster/main/docs/screenshots/menu.png" alt="" height="80"><br><b>The House of the Dead 2</b></a><br><sub>The classic SEGA light-gun shooter (2001 PC), running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-2-portmaster/releases/latest"><sub>Download</sub></a></td>
     <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster"><img src="https://raw.githubusercontent.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster/main/docs/screenshots/title.png" alt="" height="80"><br><b>The House of the Dead III</b></a><br><sub>The SEGA light-gun shooter (2005 PC), running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/house-of-the-dead-3-portmaster/releases/latest"><sub>Download</sub></a></td>
     <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/fahrenheit-portmaster"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/312840/header.jpg" alt="" height="80"><br><b>Fahrenheit: Indigo Prophecy</b></a><br><sub>Quantic Dream's interactive thriller, running natively on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/fahrenheit-portmaster/releases/latest"><sub>Download</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://github.com/ROARPTHEGREAT/bully-portmaster"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/12200/header.jpg" alt="" height="80"><br><b>Bully: Anniversary Edition</b></a><br><sub>A year at Bullworth Academy, on your handheld</sub><br><a href="https://github.com/ROARPTHEGREAT/bully-portmaster/releases/latest"><sub>Download</sub></a></td>
   </tr>
 </table>
 
